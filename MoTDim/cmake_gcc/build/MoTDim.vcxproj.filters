@@ -1,0 +1,3082 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\btl_interface.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\btl_interface_storage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\app_properties.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\btl_internal_flash.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\os_systick.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_assert.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_cmsis_os2_common.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_core_cortexm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_slist.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_syscalls.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_cmsis_os2_ext_task_register.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\startup_efr32mg24.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\system_efr32mg24.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_gpio.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_led.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_pwm_led.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_simple_led.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_simple_rgb_pwm_led.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dmadrv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\gpiointerrupt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3_cache.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3_default_common_linker.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3_hal_flash.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3_lock.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3_object.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3_page.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nvm3_utils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\uartdrv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_acmp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_burtc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_cmu.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_dbg.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_emu.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_eusart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_gpcrc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_gpio.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_i2c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_iadc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_ldma.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_letimer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_msc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_opamp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_pcnt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_prs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_rmu.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_system.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_timer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_usart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_vdac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\em_wdog.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_hal_gpio.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_hal_sysrtc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_hal_system.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pa_conversions_efr32.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pa_curves_efr32.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_ble_config_38M4Hz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_ble_config_39MHz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_ble_config_40MHz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_ieee802154_config_38M4Hz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_ieee802154_config_39MHz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_ieee802154_config_40MHz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_rfsense_ook_config_38M4Hz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_rfsense_ook_config_39MHz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_rfsense_ook_config_40MHz.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_phy_overrides.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_util_power_manager_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_util_pti.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_util_rssi.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_rail_util_sequencer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_attestation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_cipher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_entropy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_hash.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_key_derivation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_key_handling.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_signature.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_se_manager_util.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_manager_mailbox.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mbedtls_cmac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mbedtls_ecdsa_ecdh.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mbedtls_sha.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\se_aes.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_entropy_hardware.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_mbedtls.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_psa_crypto.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_psa_crypto.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_protocol_crypto_radioaes.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_radioaes_management.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_psa_its_nvm3.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_psa_driver_common.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_psa_driver_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_psa_trng.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_driver_aead.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_driver_builtin_keys.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_driver_cipher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_driver_key_derivation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_driver_key_management.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_driver_mac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_driver_signature.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_opaque_driver_aead.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_opaque_driver_cipher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_opaque_driver_mac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_opaque_key_derivation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_transparent_driver_aead.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_transparent_driver_cipher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_transparent_driver_hash.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_transparent_driver_mac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_transparent_key_derivation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_se_version_dependencies.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_crypto_s2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_psec_osal_cmsis_rtos2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_clock_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_clock_manager_hal_s2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_clock_manager_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_clock_manager_init_hal_s2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_device_init_dcdc_s2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_device_clock_efr32xg24.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_device_peripheral_hal_efr32xg24.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_device_clock.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_device_gpio.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_device_peripheral.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_hfxo_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_hfxo_manager_hal_s2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_interrupt_manager_cortexm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_iostream.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_iostream_rtt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_memory_profiler_stubs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_memory_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_memory_manager_cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_memory_manager_dynamic_reservation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_memory_manager_pool.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_memory_manager_pool_common.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_memory_manager_region.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_memory_manager_retarget.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_memory_manager_common.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_mpu_s2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_power_manager_common.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_power_manager_em4.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_power_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_power_manager_debug.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_power_manager_hal_s2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\main_retarget.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_main_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_main_init_memory.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_main_kernel.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_sleeptimer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_sleeptimer_hal_burtc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_sleeptimer_hal_sysrtc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_sleeptimer_hal_timer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_udelay.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_udelay_armv6m_gcc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bgcommon_debug_efr32.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_btctrl_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_btctrl_init_tasklets.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_bt_rtos_adaptation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_bt_stack_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_accept_list_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_advertiser_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_connection_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_dynamic_gattdb_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_external_bondingdb_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_host_adaptation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_l2cap_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_pawr_advertiser_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_periodic_advertiser_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sli_bt_sync_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\alarm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\crypto.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\diag.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\entropy.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\flash.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ieee802154-packet-utils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\memory.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\misc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\radio.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_coex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_extension.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_power_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_gp_interface.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sleep.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\soft_source_match_table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\startup-gcc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\system.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\backbone_router_ftd_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\backbone_router_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ble_secure_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\border_agent_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\border_router_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\border_routing_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\channel_manager_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\channel_monitor_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\child_supervision_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\coap_secure_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\coap_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\commissioner_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\config_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\crypto_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_ftd_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_updater_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\diag_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_client_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dnssd_server_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\error_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\heap_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\history_tracker_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\icmp6_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\instance_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip6_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\jam_detection_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\joiner_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_metrics_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_raw_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\logging_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mdns_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mesh_diag_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\message_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\multi_radio_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nat64_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ncp_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\netdata_publisher_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\netdata_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\netdiag_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_time_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ping_sender_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_stats_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\random_crypto_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\random_noncrypto_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\server_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sntp_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_client_buffers_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_client_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_server_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tasklet_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcat_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_ext_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread_ftd_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trel_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\udp_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\verhoeff_checksum_wrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_ot_rtos_adaptation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bluetooth_cli.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\src\cli\cli_utils.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\security_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\circular_queue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cmsis_os2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\croutine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\event_groups.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\list.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mpu_wrappers_v2_asm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\port.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\portasm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\heap_3.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tick_power_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\queue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\stream_buffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tasks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\timers.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\aes.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\asn1parse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\asn1write.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\base64.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bignum.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bignum_core.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bignum_mod.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bignum_mod_raw.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\block_cipher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cipher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cipher_wrap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cmac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\constant_time.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ctr_drbg.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ecdsa.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ecp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ecp_curves.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ecp_curves_new.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\entropy.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\entropy_poll.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\hmac_drbg.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\md.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\oid.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pem.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pk.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pk_ecc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pk_wrap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pkparse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\pkwrite.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\platform.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\platform_util.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_aead.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_cipher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_driver_wrappers_no_static.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_ecp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_ffdh.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_hash.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_mac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_pake.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_rsa.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_se.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_slot_management.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_crypto_storage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\psa_util.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\sha256.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\threading.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509_create.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509_crl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509_crt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509_csr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509write.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509write_crt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\x509write_csr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_uart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\debug_uart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\platforms\utils\link_metrics.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\platforms\utils\mac_frame.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\settings_ram.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\uart_rtt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_bbr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_br.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_coap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_coap_secure.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_commissioner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_dataset.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_dns.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_history.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_joiner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_link_metrics.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_mac_filter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_mdns.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_mesh_diag.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_network_data.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_ping.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_srp_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_srp_server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_tcat.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_tcp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cli_udp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_utils.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\backbone_router_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\backbone_router_ftd_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ble_secure_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\border_agent_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\border_router_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\border_routing_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\channel_manager_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\channel_monitor_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\child_supervision_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\coap_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\coap_secure_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\commissioner_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\crypto_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_ftd_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_updater_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\diags_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_server_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\error_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\heap_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\history_tracker_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\icmp6_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\instance_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip6_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\jam_detection_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\joiner_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_metrics_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_raw_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\logging_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mdns_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mesh_diag_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\message_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\multi_radio_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nat64_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\netdata_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\netdata_publisher_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\netdiag_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_time_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ping_sender_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_stats_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\random_crypto_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\random_noncrypto_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\server_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sntp_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_client_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_client_buffers_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_server_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tasklet_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_ext_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread_ftd_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trel_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\udp_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\verhoeff_checksum_api.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\backbone_tmf.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bbr_leader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bbr_local.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bbr_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\multicast_listeners_table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ndproxy_table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\infra_if.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\routing_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\coap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\coap_message.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\coap_secure.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\appender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\binary_search.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\crc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\data.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\error.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\frame_builder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\frame_data.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\heap.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\heap_data.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\heap_string.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\log.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\message.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\notifier.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\offset_range.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\preference.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\random.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\settings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\string.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tasklet.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\time_ticker.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\timer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tlvs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trickle_timer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\uptime.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\aes_ccm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\aes_ecb.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\crypto_platform.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\hkdf_sha256.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\hmac_sha256.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mbedtls.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\sha256.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\storage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\factory_diags.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\instance\instance.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\channel_mask.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\data_poll_handler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\data_poll_sender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_raw.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mac_filter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\mac_frame.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mac_header_ie.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mac_links.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mac_types.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sub_mac.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sub_mac_callbacks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sub_mac_csl_receiver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sub_mac_wed.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\wakeup_tx_scheduler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\announce_begin_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\border_agent.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\commissioner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_manager_ftd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dataset_updater.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\energy_scan_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\extended_panid.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\joiner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\joiner_router.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\meshcop.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\meshcop_leader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\meshcop_tlvs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_name.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\panid_query_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\secure_transport.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcat_agent.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\timestamp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\checksum.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dhcp6_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dhcp6_server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_dso.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_platform.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dns_types.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dnssd.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dnssd_server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\icmp6.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip4_types.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip6.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip6_address.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip6_filter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip6_headers.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ip6_mpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mdns.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nat64_translator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nd6.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\nd_agent.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\netif.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sntp_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\socket.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_advertising_proxy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_client.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp6.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp6_ext.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\udp6.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ble_secure.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\radio.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_callbacks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_platform.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trel_interface.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trel_link.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trel_packet.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trel_peer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\trel_peer_discoverer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\address_resolver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\announce_begin_server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\announce_sender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\anycast_locator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\child.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\child_supervision.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\child_table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\csl_tx_scheduler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\discover_scanner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\dua_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\energy_scan_server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\indirect_sender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\key_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\link_metrics.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_metrics_types.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_quality.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\lowpan.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mesh_forwarder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mesh_forwarder_ftd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mesh_forwarder_mtd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mle.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mle_ftd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mle_tlvs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mle_types.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mlr_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\neighbor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\neighbor_table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_leader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_leader_ftd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_local.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_notifier.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_publisher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_service.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_tlvs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_data_types.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_diagnostic.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\network_diagnostic_tlvs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\panid_query_server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\radio_selector.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\router.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\router_table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\src_match_controller.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread_link_info.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread_netif.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\time_sync_service.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tmf.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\uri_paths.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\version.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\channel_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\channel_monitor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\flash.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\heap.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\history_tracker.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\jam_detector.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\link_metrics_manager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\mesh_diag.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\otns.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\parse_cmdline.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ping_sender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\power_calibration.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\slaac_address.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\srp_client_buffers.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\verhoeff_checksum.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cc_newreno.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_fastopen.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_input.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_output.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_reass.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_sack.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_subr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_timer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_timewait.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\tcp_usrreq.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bitmap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cbuf.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\lbuf.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\gatt_db.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_bluetooth.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_event_handler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_iostream_handles.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_ot_custom_cli.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_ot_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_simple_led_instances.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_simple_rgb_pwm_led_instances.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\sl_uartdrv_init.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\callback-stub.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cluster-init-callback.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Accessors.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cluster-objects.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\IMClusterCommandHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\main.c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SEGGER_RTT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BaseApplication.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\LEDWidget.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MatterConfig.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MatterShell.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OTAConfig.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ProvisionStorageCustom.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ProvisionStorageDefault.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ICDShellCommands.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\silabs_utils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SoftwareFaultReports.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\syscalls_stubs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SilabsTestEventTriggerDelegate.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\uart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceInfoProviderImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cmd_misc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\cmd_otcli.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\shell\shell_common\globals.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AccessControl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AccessRestrictionProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExampleAccessControlDelegate.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PermissiveAccessControlDelegate.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeAccessInterfaceRegistry.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributePathExpandIterator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeReportBuilder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeValueEncoder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BufferedReadCallback.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CASEClient.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CASESessionManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ChunkedWriteCallback.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\access-control-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ArlEncoder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AdministratorCommissioningCluster.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AdministratorCommissioningLogic.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\administrator-commissioning-server\CodegenIntegration.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\basic-information.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BindingManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\bindings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PendingNotificationMap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\descriptor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BDXDiagnosticLogsProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\diagnostic-logs-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ethernet-network-diagnostics-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\fixed-label-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\general-commissioning-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\general-diagnostics-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GenericFaultTestEventTriggerHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\group-key-mgmt-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\groups-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\icd-management-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\identify-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\level-control.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\localization-configuration-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CodegenInstance.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\NetworkCommissioningCluster.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\NetworkCommissioningLogic.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ThreadScanResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\WifiScanResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\on-off-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\operational-credentials-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BDXDownloader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultOTARequestor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultOTARequestorDriver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultOTARequestorStorage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExtendedOTARequestorDriver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ota-requestor-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OTATestEventTriggerHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExtensionFieldSetsImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SceneHandlerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\scenes-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SceneTableImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\software-diagnostics-server\CodegenIntegration.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\software-diagnostics-logic.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\software-fault-listener.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\switch-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread-network-diagnostics-provider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\thread-network-diagnostics-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\time-format-localization-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultTimeSyncDelegate.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\time-synchronization-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TimeSyncDataProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\user-label-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\wifi-network-diagnostics-server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ClusterStateCache.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandHandlerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandHandlerInterfaceRegistry.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandResponseSender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandSender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ActionReturnStatus.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MetadataLookup.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ProviderMetadataTree.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\FabricScopedPreEncodedValue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PreEncodedValue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StructDecodeIterator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\WrappedStructEncoder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceProxy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventManagement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\FailSafeContext.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GlobalAttributes.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ICDCheckInSender.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ICDConfigurationData.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ICDManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ICDMonitoringTable.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ICDNotifier.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InteractionModelDelegatePointers.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InteractionModelEngine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ArrayBuilder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ArrayParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeDataIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeDataIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributePathIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributePathIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeReportIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeReportIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeStatusIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributeStatusIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Builder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ClusterPathIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandDataIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandPathIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandStatusIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DataVersionFilterIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DataVersionFilterIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventDataIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventFilterIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventFilterIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventPathIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventPathIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventReportIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventReportIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EventStatusIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InvokeRequestMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InvokeRequests.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InvokeResponseIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InvokeResponseIBs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InvokeResponseMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ListBuilder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ListParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MessageBuilder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MessageDefHelper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MessageParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Parser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReadRequestMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReportDataMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StatusIB.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StatusResponseMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StructBuilder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StructParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SubscribeRequestMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SubscribeResponseMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TimedRequestMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\WriteRequestMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\WriteResponseMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OperationalSessionSetup.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PendingResponseTrackerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReadClient.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReadHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\reporting\Engine.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\reporting.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReportSchedulerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SynchronizedReportSchedulerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SafeAttributePersistenceProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultServerCluster.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ServerClusterInterface.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AclStorage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommissioningWindowManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultAclStorage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server\Dnssd.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EchoHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Server.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SimpleSubscriptionResumptionStorage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StatusResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StorageDelegateWrapper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SubscriptionResumptionSessionEstablisher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TimedHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TimedRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TimerDelegates.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\attribute-metadata.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\attribute-storage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\attribute-table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\binding-table.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DataModelHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ember-io-storage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ember-strings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\generic-callback-stubs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MatterCallbacks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AttributePersistenceProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultAttributePersistenceProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeferredAttributePersistenceProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\privilege-storage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\util.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\WriteClient.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\WriteHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BLEEndPoint.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BleError.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BleLayer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BleUUID.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BtpEngine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceAttestationVerifier.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CertificationDeclaration.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPCert.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPCertFromX509.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPCertToX509.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceAttestationConstructor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceAttestationCredsProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceAttestationCredsExample.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExampleDACs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExamplePAI.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\FabricTable.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GenerateChipX509Cert.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GroupDataProviderImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\LastKnownGoodTime.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PersistentStorageOpCertStore.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPAttCert_test_vectors.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPCryptoPAL.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PersistentStorageOperationalKeystore.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PSAOperationalKeystore.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PSASessionKeystore.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\RandUtils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CodegenDataModelProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CodegenDataModelProvider_Read.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CodegenDataModelProvider_Write.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EmberAttributeDataBuffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EmberMetadata.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\Instance.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ServerClusterInterfaceRegistry.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InetArgParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InetError.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InetInterface.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\InetInterfaceImplDefault.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\IPAddress-StringFuncts.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\IPAddress.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\IPPacketInfo.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\IPPrefix.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\UDPEndPoint.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\UDPEndPointImplOpenThread.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AddressResolve.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AddressResolve_DefaultImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ASN1Error.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ASN1OID.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ASN1Reader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ASN1Time.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ASN1Writer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPError.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPKeyIds.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ErrorStr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OTAImageHeader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVCircularBuffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVDebug.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVReader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVTags.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVUpdater.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVUtilities.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVWriter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Advertiser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Discovery_ImplPlatform.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\IPAddressSorter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Resolver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ResolverProxy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ServiceNaming.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TxtFields.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\BLE.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Device.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Dns.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Help.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Meta.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OnboardingCodes.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Ota.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Stat.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommandSet.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\Engine.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MainLoopSilabs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\streamer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\streamer_silabs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\Base64.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BufferReader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BufferWriter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BytesCircularBuffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BytesToHex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPArgParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPMem.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPPlatformMemory.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\FibonacciUtils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\FixedBufferAllocator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\IniEscaping.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BinaryLogging.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TextOnlyLogging.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PersistentStorageAudit.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Pool.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PrivateHeap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReadOnlyBuffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StringBuilder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ThreadOperationalDataset.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TimeUtils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\utf8.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Verhoeff.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Verhoeff10.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ZclString.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ApplicationExchangeDispatch.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ErrorCategory.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExchangeContext.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExchangeMessageDispatch.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ExchangeMgr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReliableMessageContext.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReliableMessageMgr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ReliableMessageProtocolConfig.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CommissionableDataProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceControlServer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceInfoProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DeviceInstanceInfoProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DiagnosticDataProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\Entropy.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemTimeSupport.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GeneralUtils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\Globals.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\LockTracker.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DnssdImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GenericNetworkCommissioningThreadDriver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OpenThreadDnssdImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OpenThreadUtils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PersistedStorage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PlatformEventSupport.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\RuntimeOptionsProvider.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPMem-Platform.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ConfigurationManagerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DiagnosticDataProviderImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BLEManagerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CHIPCryptoPALPsaEfr32.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ConnectivityManagerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Efr32PsaOpaqueKeypair.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Efr32PsaOperationalKeystore.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OTAImageProcessorImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ThreadStackManagerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\KeyValueStoreManagerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Logging.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MigrationManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GsdkSpam.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SilabsPlatform.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PlatformManagerImpl.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SilabsConfig.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SingletonConfigurationManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BdxMessages.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BdxTransferDiagnosticLog.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BdxTransferProxyDiagnosticLog.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BdxTransferServer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BdxTransferSession.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BdxUri.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\StatusCode.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TransferFacilitator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EchoClient.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\EchoServer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\interaction_model\StatusCode.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Protocols.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CASEDestinationId.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CASEServer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CASESession.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CheckInCounter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CheckinMessage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DefaultSessionResumptionStorage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MessageCounterManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PairingSession.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PASESession.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SessionEstablishmentExchangeDispatch.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SimpleSessionResumptionStorage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\StatusReport.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\UnsolicitedStatusHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\UserDirectedCommissioningClient.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\UserDirectedCommissioningServer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Base38Decode.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Base38Encode.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ManualSetupPayloadGenerator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ManualSetupPayloadParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\OnboardingCodesUtil.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\QRCodeSetupPayloadGenerator.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\QRCodeSetupPayloadParser.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SetupPayload.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SetupPayloadHelper.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemClock.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemError.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemLayer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemLayerImplFreeRTOS.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemMutex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemPacketBuffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemStats.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SystemTimer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TLVPacketBufferBackingStore.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\WakeEvent.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\CryptoContext.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\GroupPeerMessageCounter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\raw\BLE.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\MessageHeader.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\PeerAddress.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\UDP.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SecureMessageCodec.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SecureSession.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SecureSessionTable.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\Session.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SessionHolder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\SessionManager.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\TransportMgrBase.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\AppTask.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\BindingHandler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\DataModelCallbacks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\LightSwitchMgr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\C_\slabs\MoTDimSolution\MoTDim\src\main.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\slc.dir\$(Configuration)\ShellCommands.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{9F5C883E-A0AE-38FD-AACA-86203C1DBAA5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

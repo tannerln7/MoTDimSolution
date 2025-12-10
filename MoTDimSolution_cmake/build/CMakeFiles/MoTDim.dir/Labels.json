@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/CMakeFiles/MoTDim-base"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/CMakeFiles/MoTDim-(CONFIG).rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/CMakeFiles/(CONFIG)/MoTDim-complete.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/(CONFIG)/MoTDim-build.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/(CONFIG)/MoTDim-configure.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/(CONFIG)/MoTDim-download.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/(CONFIG)/MoTDim-install.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/(CONFIG)/MoTDim-mkdir.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/(CONFIG)/MoTDim-patch.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/(CONFIG)/MoTDim-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"MoTDim"
+		],
+		"name" : "MoTDim"
+	}
+}

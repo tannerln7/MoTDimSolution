@@ -1,0 +1,10 @@
+{
+  "sdkRoot" : "C:/Users/tanne/.silabs/slt/installs/conan/p/simpleb526998f4a4d/p/",
+  "apackRoot" : "C:\\Users\\tanne\\.silabs\\slt\\installs\\archive\\zap",
+  "partOpn" : "efr32mg24b220f1536im48",
+  "zcl.matterZclJsonFile" : "C:\\Users\\tanne\\.silabs\\slt\\installs\\conan\\p\\matte7710ee5c0d1f2\\p\\src\\app\\zap-templates\\zcl\\zcl.json",
+  "zcl.zigbeeZclJsonFile" : "C:\\Users\\tanne\\.silabs\\slt\\installs\\conan\\p\\simpleb526998f4a4d\\p\\protocol\\zigbee\\..\\..\\app\\zcl\\zcl-zap.json",
+  "boards" : "none",
+  "zcl.matterTemplateJsonFile" : "C:\\Users\\tanne\\.silabs\\slt\\installs\\conan\\p\\matte7710ee5c0d1f2\\p\\src\\app\\zap-templates\\app-templates.json",
+  "zcl.zigbeeTemplateJsonFile" : "C:\\Users\\tanne\\.silabs\\slt\\installs\\conan\\p\\simpleb526998f4a4d\\p\\protocol\\zigbee\\app\\framework\\gen-template\\gen-templates.json"
+}

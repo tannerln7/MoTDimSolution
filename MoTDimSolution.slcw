@@ -1,0 +1,17 @@
+---
+workspace_name: "MoTDimSolution"
+label: "light-switch-app-thread-bootloader"
+quality: "production"
+package: "matter"
+description: "Matter solution containing both a Matter bootloader and Light Switch\
+  \ over Thread Example"
+project:
+- id: "application"
+  path: "MoTDim\\MoTDim.slcp"
+  output: "MoTDim"
+- id: "bootloader"
+  path: "MoTDim-Bootloader\\MoTDim-Bootloader.slcp"
+  output: "MoTDim-Bootloader"
+post_build:
+  profile: ""
+  path: "MoTDimSolution.slpb"

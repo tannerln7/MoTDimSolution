@@ -1,0 +1,152 @@
+# Silicon Labs Project Configuration Tools: slcp, v0, Component selection file.
+project_name: MoTDim
+label: MoTDim
+description: |
+  Matter Light Switch App
+package: matter
+quality: production
+readme:
+- {path: README.md}
+- {path: README.md}
+source:
+- {path: src/AppTask.cpp}
+- {path: src/main.cpp}
+- {path: src/DataModelCallbacks.cpp}
+- {path: src/BindingHandler.cpp}
+- {path: src/LightSwitchMgr.cpp}
+- {path: src/ShellCommands.cpp}
+include:
+- path: include
+  file_list:
+  - {path: AppConfig.h}
+  - {path: AppEvent.h}
+  - {path: AppTask.h}
+  - {path: CHIPProjectConfig.h}
+- path: include
+  file_list:
+  - {path: BindingHandler.h}
+  - {path: LightSwitchMgr.h}
+  - {path: ShellCommands.h}
+sdk: {vendor: null, id: simplicity_sdk, version: 2025.6.2}
+toolchain_settings:
+- {value: gnu++17, option: cxx_standard}
+component:
+- {from: matter, id: app_common}
+- {from: matter, id: matter}
+- {from: matter, id: matter_access_control}
+- {from: matter, id: matter_administrator_commissioning}
+- {from: matter, id: matter_basic_information}
+- {from: matter, id: matter_bindings}
+- {from: matter, id: matter_ble}
+- {from: matter, id: matter_buttons}
+- {from: matter, id: matter_check_in_message}
+- {from: matter, id: matter_configuration_over_swo}
+- {from: matter, id: matter_crypto}
+- {from: matter, id: matter_default_lcd_config}
+- {from: matter, id: matter_descriptor}
+- {from: matter, id: matter_diagnostic_logs}
+- {from: matter, id: matter_ethernet_network_diagnostics}
+- {from: matter, id: matter_fixed_label}
+- {from: matter, id: matter_gatt_static}
+- {from: matter, id: matter_general_commissioning}
+- {from: matter, id: matter_general_diagnostics}
+- {from: matter, id: matter_group_key_mgmt}
+- {from: matter, id: matter_groups}
+- {from: matter, id: matter_icd_checkin_sender}
+- {from: matter, id: matter_icd_core}
+- {from: matter, id: matter_identify}
+- {from: matter, id: matter_leds}
+- {from: matter, id: matter_level_control}
+- {from: matter, id: matter_light_switch}
+- {from: matter, id: matter_localization_configuration}
+- {from: matter, id: matter_log_uart}
+- {from: matter, id: matter_network_commissioning}
+- {from: matter, id: matter_on_off}
+- {from: matter, id: matter_operational_credentials}
+- {from: matter, id: matter_ota_requestor}
+- {from: matter, id: matter_ota_support}
+- {from: matter, id: matter_platform_mg}
+- {from: matter, id: matter_provision_default}
+- {from: matter, id: matter_scenes}
+- {from: matter, id: matter_segger_rtt}
+- {from: matter, id: matter_shell}
+- {from: matter, id: matter_software_diagnostics}
+- {from: matter, id: matter_switch}
+- {from: matter, id: matter_test_event_trigger}
+- {from: matter, id: matter_thread}
+- {from: matter, id: matter_thread_network_diagnostics}
+- {from: matter, id: matter_time_format_localization}
+- {from: matter, id: matter_time_synchronization}
+- {from: matter, id: matter_user_label}
+- {from: matter, id: matter_wifi_network_diagnostics}
+- {id: EFR32MG24B220F1536IM48}
+- {id: clock_manager}
+- {id: device_init}
+- {id: ot_stack_mtd}
+- instance: [inst0]
+  id: pwm
+- {id: rail_util_pti}
+- {id: sl_main}
+other_file:
+- {path: qr_code_img.png}
+define:
+- {name: CHIP_CRYPTO_PLATFORM, value: '1'}
+- {name: _WANT_REENT_SMALL, value: '1'}
+- {name: NVM3_DEFAULT_NVM_SIZE, value: '40960'}
+- {name: NVM3_DEFAULT_MAX_OBJECT_SIZE, value: '4092'}
+config_file:
+- {path: config/common/icd-lit-light-switch-app.zap, directory: common}
+- {path: config/provision/provision.mattpconf, directory: provision}
+requires:
+- {name: matter_drivers_series_2}
+configuration:
+- condition: [matter_ble_side_channel]
+  name: SL_BT_CONFIG_USER_ADVERTISERS
+  value: '2'
+- condition: [device_series_3]
+  name: SL_TOKEN_MANAGER_STATIC_SECURE_TOKEN_SIZE
+  value: '8192'
+- {name: SL_OPENTHREAD_ENABLE_APP_TASK, value: '0'}
+- {name: SL_OPENTHREAD_ENABLE_CLI_TASK, value: '0'}
+- {name: OPENTHREAD_CONFIG_LOG_OUTPUT, value: OPENTHREAD_CONFIG_LOG_OUTPUT_APP}
+- condition: [matter_thread_cert_libs]
+  name: SL_MBEDTLS_KEY_EXCHANGE_ECDHE_ECDSA_ENABLED
+  value: '1'
+- {name: SL_MBEDTLS_KEY_EXCHANGE_PSK_ENABLED, value: '1'}
+- condition: [matter_thread_coap_cert_libs]
+  name: OPENTHREAD_CONFIG_COAP_API_ENABLE
+  value: '1'
+- condition: [matter_thread_coap_cert_libs]
+  name: OPENTHREAD_CONFIG_COAP_OBSERVE_API_ENABLE
+  value: '1'
+- condition: [matter_thread_coap_cert_libs]
+  name: OPENTHREAD_CONFIG_COAP_SECURE_API_ENABLE
+  value: '1'
+- {name: SL_STACK_SIZE, value: '4608'}
+- unless: [device_series_3]
+  name: SL_BT_RTOS_EVENT_HANDLER_STACK_SIZE
+  value: '1536'
+- condition: [device_series_3]
+  name: SL_BT_RTOS_EVENT_HANDLER_STACK_SIZE
+  value: '1856'
+- {name: CIRCULAR_QUEUE_LEN_MAX, value: '16'}
+- {name: SL_MBEDTLS_PSA_ASSUME_EXCLUSIVE_BUFFERS, value: '1'}
+- {name: CHIP_CONFIG_ENABLE_ICD_LIT, value: '1'}
+- {name: CHIP_CONFIG_ENABLE_ICD_CIP, value: '1'}
+- {name: CHIP_CONFIG_ENABLE_ICD_UAT, value: '1'}
+- {name: CHIP_CONFIG_ENABLE_ICD_DSLS, value: '1'}
+- {name: SL_IDLE_MODE_DURATION_S, value: '600'}
+- {name: SL_ACTIVE_MODE_DURATION_MS, value: '0'}
+- {name: SL_ACTIVE_MODE_THRESHOLD, value: '5000'}
+- {name: SL_TRANSPORT_IDLE_INTERVAL, value: '900'}
+- {name: SL_TRANSPORT_ACTIVE_INTERVAL, value: '1000'}
+- {name: CHIP_CONFIG_SYNCHRONOUS_REPORTS_ENABLED, value: '1'}
+- {name: CHIP_CONFIG_SUBSCRIPTION_TIMEOUT_RESUMPTION, value: '0'}
+ui_hints:
+  highlight:
+  - {path: README.md}
+sdk_extension:
+- {vendor: null, id: matter, version: 2.7.0}
+post_build:
+- {path: MoTDim.slpb, profile: application}
+

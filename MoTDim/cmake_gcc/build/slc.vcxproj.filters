@@ -1,0 +1,3082 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\bootloader\api\btl_interface.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\bootloader\api\btl_interface_storage.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\bootloader\app_properties\app_properties.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\bootloader\core\flash\btl_internal_flash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\CMSIS\RTOS2\Source\os_systick.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\common\src\sl_assert.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\common\src\sl_cmsis_os2_common.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\common\src\sl_core_cortexm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\common\src\sl_slist.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\common\src\sl_syscalls.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\common\src\sli_cmsis_os2_ext_task_register.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\Device\SiliconLabs\EFR32MG24\Source\startup_efr32mg24.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\Device\SiliconLabs\EFR32MG24\Source\system_efr32mg24.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\driver\gpio\src\sl_gpio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\driver\leddrv\src\sl_led.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\driver\leddrv\src\sl_pwm_led.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\driver\leddrv\src\sl_simple_led.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\driver\leddrv\src\sl_simple_rgb_pwm_led.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\dmadrv\src\dmadrv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\gpiointerrupt\src\gpiointerrupt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3_cache.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3_default_common_linker.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3_hal_flash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3_lock.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3_object.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3_page.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\nvm3\src\nvm3_utils.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emdrv\uartdrv\src\uartdrv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_acmp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_burtc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_cmu.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_dbg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_emu.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_eusart.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_gpcrc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_gpio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_i2c.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_iadc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_ldma.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_letimer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_msc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_opamp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_pcnt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_prs.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_rmu.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_system.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_timer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_usart.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_vdac.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\emlib\src\em_wdog.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\peripheral\src\sl_hal_gpio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\peripheral\src\sl_hal_sysrtc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\peripheral\src\sl_hal_system.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\pa-conversions\pa_conversions_efr32.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\pa-conversions\pa_curves_efr32.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_ble_config_38M4Hz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_ble_config_39MHz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_ble_config_40MHz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_ieee802154_config_38M4Hz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_ieee802154_config_39MHz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_ieee802154_config_40MHz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_rfsense_ook_config_38M4Hz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_rfsense_ook_config_39MHz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\efr32xg24\sl_rail_rfsense_ook_config_40MHz.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_built_in_phys\sl_rail_phy_overrides.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_power_manager_init\sl_rail_util_power_manager_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_pti\sl_rail_util_pti.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_rssi\sl_rail_util_rssi.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\radio\rail_lib\plugin\rail_util_sequencer\sl_rail_util_sequencer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_attestation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_entropy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_hash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_key_derivation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_key_handling.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_signature.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sl_se_manager_util.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\se_manager\src\sli_se_manager_mailbox.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\mbedtls_cmac.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\mbedtls_ecdsa_ecdh.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\mbedtls_sha.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\se_aes.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\sl_entropy_hardware.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\sl_mbedtls.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\sl_psa_crypto.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_mbedtls_support\src\sli_psa_crypto.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_protocol_crypto\src\sli_protocol_crypto_radioaes.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_protocol_crypto\src\sli_radioaes_management.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sl_psa_its_nvm3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_psa_driver_common.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_psa_driver_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_psa_trng.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_aead.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_builtin_keys.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_key_derivation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_key_management.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_mac.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_signature.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_driver_aead.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_driver_cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_driver_mac.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_key_derivation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_aead.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_hash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_mac.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_key_derivation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sl_psa_driver\src\sli_se_version_dependencies.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sli_crypto\src\sl_crypto_s2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\security\sl_component\sli_psec_osal\src\sli_psec_osal_cmsis_rtos2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\clock_manager\src\sl_clock_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\clock_manager\src\sl_clock_manager_hal_s2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\clock_manager\src\sl_clock_manager_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\clock_manager\src\sl_clock_manager_init_hal_s2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\device_init\src\sl_device_init_dcdc_s2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\device_manager\clocks\sl_device_clock_efr32xg24.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\device_manager\devices\sl_device_peripheral_hal_efr32xg24.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\device_manager\src\sl_device_clock.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\device_manager\src\sl_device_gpio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\device_manager\src\sl_device_peripheral.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\hfxo_manager\src\sl_hfxo_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\hfxo_manager\src\sl_hfxo_manager_hal_s2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\interrupt_manager\src\sl_interrupt_manager_cortexm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\iostream\src\sl_iostream.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\iostream\src\sl_iostream_rtt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\profiler\src\sli_memory_profiler_stubs.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sl_memory_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sl_memory_manager_cpp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sl_memory_manager_dynamic_reservation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sl_memory_manager_pool.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sl_memory_manager_pool_common.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sl_memory_manager_region.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sl_memory_manager_retarget.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\memory_manager\src\sli_memory_manager_common.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\mpu\src\sl_mpu_s2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\power_manager\src\common\sl_power_manager_common.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\power_manager\src\common\sl_power_manager_em4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\power_manager\src\sleep_loop\sl_power_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\power_manager\src\sleep_loop\sl_power_manager_debug.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\power_manager\src\sleep_loop\sl_power_manager_hal_s2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sl_main\src\rtos\main_retarget.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sl_main\src\sl_main_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sl_main\src\sl_main_init_memory.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sl_main\src\sl_main_kernel.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sleeptimer\src\sl_sleeptimer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sleeptimer\src\sl_sleeptimer_hal_burtc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sleeptimer\src\sl_sleeptimer_hal_sysrtc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\sleeptimer\src\sl_sleeptimer_hal_timer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\udelay\src\sl_udelay.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\bgcommon\src\sli_bgcommon_debug_efr32.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\bgstack\ll\src\sl_btctrl_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\bgstack\ll\src\sl_btctrl_init_tasklets.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sl_bt_rtos_adaptation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sl_bt_stack_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_accept_list_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_advertiser_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_connection_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_dynamic_gattdb_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_external_bondingdb_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_host_adaptation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_l2cap_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_pawr_advertiser_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_periodic_advertiser_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\bluetooth\src\sli_bt_sync_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\alarm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\crypto.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\diag.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\entropy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\flash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\ieee802154-packet-utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\memory.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\misc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\radio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\radio_coex.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\radio_extension.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\radio_power_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\sl_gp_interface.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\sleep.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\soft_source_match_table.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\startup-gcc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\efr32\system.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\backbone_router_ftd_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\backbone_router_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\ble_secure_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\border_agent_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\border_router_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\border_routing_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\channel_manager_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\channel_monitor_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\child_supervision_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\cli_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\coap_secure_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\coap_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\commissioner_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\config_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\crypto_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\dataset_ftd_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\dataset_updater_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\dataset_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\diag_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\dns_client_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\dns_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\dnssd_server_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\error_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\heap_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\history_tracker_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\icmp6_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\instance_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\ip6_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\jam_detection_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\joiner_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\link_metrics_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\link_raw_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\link_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\logging_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\mdns_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\mesh_diag_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\message_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\multi_radio_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\nat64_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\ncp_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\netdata_publisher_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\netdata_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\netdiag_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\network_time_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\ping_sender_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\radio_stats_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\random_crypto_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\random_noncrypto_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\server_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\sntp_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\srp_client_buffers_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\srp_client_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\srp_server_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\tasklet_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\tcat_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\tcp_ext_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\tcp_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\thread_ftd_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\thread_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\trel_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\udp_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\rtos-wrappers\verhoeff_checksum_wrapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\platform-abstraction\rtos\sl_ot_rtos_adaptation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\src\cli\bluetooth_cli.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\protocol\openthread\src\cli\cli_utils.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\plugin\security_manager\security_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\silicon_labs\silabs_core\queue\circular_queue.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\cmsis\Source\cmsis_os2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\croutine.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\event_groups.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\list.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\portable\GCC\ARM_CM33_NTZ\non_secure\mpu_wrappers_v2_asm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\portable\GCC\ARM_CM33_NTZ\non_secure\port.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\portable\GCC\ARM_CM33_NTZ\non_secure\portasm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\portable\MemMang\heap_3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\portable\SiliconLabs\cortexm\tick_power_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\queue.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\stream_buffer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\tasks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\freertos\kernel\timers.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\aes.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\asn1parse.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\asn1write.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\base64.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\bignum.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\bignum_core.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\bignum_mod.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\bignum_mod_raw.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\block_cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\cipher_wrap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\cmac.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\constant_time.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\ctr_drbg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\ecdsa.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\ecp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\ecp_curves.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\ecp_curves_new.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\entropy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\entropy_poll.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\hmac_drbg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\md.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\oid.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\pem.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\pk.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\pk_ecc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\pk_wrap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\pkparse.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\pkwrite.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\platform.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\platform_util.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_aead.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_client.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_driver_wrappers_no_static.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_ecp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_ffdh.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_hash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_mac.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_pake.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_rsa.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_se.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_slot_management.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_crypto_storage.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\psa_util.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\sha256.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\threading.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509_create.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509_crl.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509_crt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509_csr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509write.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509write_crt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\mbedtls\library\x509write_csr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\apps\cli\cli_uart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\platforms\utils\debug_uart.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\platforms\utils\link_metrics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\platforms\utils\mac_frame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\platforms\utils\settings_ram.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\examples\platforms\utils\uart_rtt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_bbr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_br.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_coap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_coap_secure.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_commissioner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_dataset.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_dns.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_history.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_joiner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_link_metrics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_mac_filter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_mdns.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_mesh_diag.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_network_data.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_ping.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_srp_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_srp_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_tcat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_tcp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_udp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\cli\cli_utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\backbone_router_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\backbone_router_ftd_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\ble_secure_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\border_agent_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\border_router_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\border_routing_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\channel_manager_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\channel_monitor_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\child_supervision_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\coap_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\coap_secure_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\commissioner_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\crypto_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\dataset_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\dataset_ftd_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\dataset_updater_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\diags_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\dns_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\dns_server_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\error_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\heap_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\history_tracker_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\icmp6_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\instance_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\ip6_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\jam_detection_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\joiner_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\link_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\link_metrics_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\link_raw_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\logging_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\mdns_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\mesh_diag_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\message_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\multi_radio_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\nat64_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\netdata_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\netdata_publisher_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\netdiag_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\network_time_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\ping_sender_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\radio_stats_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\random_crypto_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\random_noncrypto_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\server_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\sntp_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\srp_client_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\srp_client_buffers_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\srp_server_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\tasklet_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\tcp_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\tcp_ext_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\thread_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\thread_ftd_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\trel_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\udp_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\api\verhoeff_checksum_api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\backbone_router\backbone_tmf.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\backbone_router\bbr_leader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\backbone_router\bbr_local.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\backbone_router\bbr_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\backbone_router\multicast_listeners_table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\backbone_router\ndproxy_table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\border_router\infra_if.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\border_router\routing_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\coap\coap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\coap\coap_message.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\coap\coap_secure.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\appender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\binary_search.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\crc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\data.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\error.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\frame_builder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\frame_data.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\heap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\heap_data.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\heap_string.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\log.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\message.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\notifier.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\offset_range.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\preference.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\random.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\settings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\string.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\tasklet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\time_ticker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\timer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\tlvs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\trickle_timer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\common\uptime.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\aes_ccm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\aes_ecb.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\crypto_platform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\hkdf_sha256.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\hmac_sha256.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\mbedtls.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\sha256.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\crypto\storage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\diags\factory_diags.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\instance\instance.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\channel_mask.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\data_poll_handler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\data_poll_sender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\link_raw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\mac.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\mac_filter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\mac_frame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\mac_header_ie.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\mac_links.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\mac_types.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\sub_mac.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\sub_mac_callbacks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\sub_mac_csl_receiver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\sub_mac_wed.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\mac\wakeup_tx_scheduler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\announce_begin_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\border_agent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\commissioner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\dataset.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\dataset_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\dataset_manager_ftd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\dataset_updater.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\energy_scan_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\extended_panid.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\joiner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\joiner_router.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\meshcop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\meshcop_leader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\meshcop_tlvs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\network_name.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\panid_query_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\secure_transport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\tcat_agent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\meshcop\timestamp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\checksum.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dhcp6_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dhcp6_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dns_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dns_dso.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dns_platform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dns_types.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dnssd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\dnssd_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\icmp6.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\ip4_types.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\ip6.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\ip6_address.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\ip6_filter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\ip6_headers.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\ip6_mpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\mdns.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\nat64_translator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\nd6.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\nd_agent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\netif.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\sntp_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\socket.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\srp_advertising_proxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\srp_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\srp_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\tcp6.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\tcp6_ext.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\net\udp6.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\ble_secure.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\radio.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\radio_callbacks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\radio_platform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\trel_interface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\trel_link.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\trel_packet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\trel_peer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\radio\trel_peer_discoverer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\address_resolver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\announce_begin_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\announce_sender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\anycast_locator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\child.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\child_supervision.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\child_table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\csl_tx_scheduler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\discover_scanner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\dua_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\energy_scan_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\indirect_sender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\key_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\link_metrics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\link_metrics_types.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\link_quality.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\lowpan.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mesh_forwarder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mesh_forwarder_ftd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mesh_forwarder_mtd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mle_ftd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mle_tlvs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mle_types.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\mlr_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\neighbor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\neighbor_table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_leader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_leader_ftd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_local.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_notifier.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_publisher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_service.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_tlvs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_data_types.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_diagnostic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\network_diagnostic_tlvs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\panid_query_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\radio_selector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\router.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\router_table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\src_match_controller.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\thread_link_info.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\thread_netif.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\time_sync_service.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\tmf.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\uri_paths.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\thread\version.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\channel_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\channel_monitor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\flash.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\heap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\history_tracker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\jam_detector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\link_metrics_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\mesh_diag.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\otns.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\parse_cmdline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\ping_sender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\power_calibration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\slaac_address.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\srp_client_buffers.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\src\core\utils\verhoeff_checksum.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\cc\cc_newreno.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_fastopen.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_input.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_output.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_reass.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_sack.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_subr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_timer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_timewait.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\bsdtcp\tcp_usrreq.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\lib\bitmap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\lib\cbuf.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\util\third_party\openthread\third_party\tcplp\lib\lbuf.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\gatt_db.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_bluetooth.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_event_handler.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_iostream_handles.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_ot_custom_cli.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_ot_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_simple_led_instances.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_simple_rgb_pwm_led_instances.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\sl_uartdrv_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\zap-generated\app\callback-stub.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\zap-generated\app\cluster-init-callback.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\zap-generated\attributes\Accessors.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\zap-generated\cluster-objects.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\autogen\zap-generated\IMClusterCommandHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\slc\component\sdk-content\simplicity-sdk\util\third_party\segger\systemview\SEGGER\SEGGER_RTT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\BaseApplication.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\LEDWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\MatterConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\MatterShell.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\OTAConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\provision\ProvisionStorageCustom.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\provision\ProvisionStorageDefault.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\shell\icd\ICDShellCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\silabs_utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\SoftwareFaultReports.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\syscalls_stubs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\test-event-trigger\SilabsTestEventTriggerDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\platform\silabs\uart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\providers\DeviceInfoProviderImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\shell\shell_common\cmd_misc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\shell\shell_common\cmd_otcli.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\examples\shell\shell_common\globals.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\access\AccessControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\access\AccessRestrictionProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\access\examples\ExampleAccessControlDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\access\examples\PermissiveAccessControlDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\AttributeAccessInterfaceRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\AttributePathExpandIterator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\AttributeReportBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\AttributeValueEncoder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\BufferedReadCallback.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\CASEClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\CASESessionManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\ChunkedWriteCallback.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\access-control-server\access-control-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\access-control-server\ArlEncoder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\administrator-commissioning-server\AdministratorCommissioningCluster.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\administrator-commissioning-server\AdministratorCommissioningLogic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\administrator-commissioning-server\CodegenIntegration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\basic-information\basic-information.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\bindings\BindingManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\bindings\bindings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\bindings\PendingNotificationMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\descriptor\descriptor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\diagnostic-logs-server\BDXDiagnosticLogsProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\diagnostic-logs-server\diagnostic-logs-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ethernet-network-diagnostics-server\ethernet-network-diagnostics-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\fixed-label-server\fixed-label-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\general-commissioning-server\general-commissioning-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\general-diagnostics-server\general-diagnostics-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\general-diagnostics-server\GenericFaultTestEventTriggerHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\group-key-mgmt-server\group-key-mgmt-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\groups-server\groups-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\icd-management-server\icd-management-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\identify-server\identify-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\level-control\level-control.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\localization-configuration-server\localization-configuration-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\network-commissioning\CodegenInstance.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\network-commissioning\NetworkCommissioningCluster.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\network-commissioning\NetworkCommissioningLogic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\network-commissioning\ThreadScanResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\network-commissioning\WifiScanResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\on-off-server\on-off-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\operational-credentials-server\operational-credentials-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ota-requestor\BDXDownloader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ota-requestor\DefaultOTARequestor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ota-requestor\DefaultOTARequestorDriver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ota-requestor\DefaultOTARequestorStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ota-requestor\ExtendedOTARequestorDriver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ota-requestor\ota-requestor-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\ota-requestor\OTATestEventTriggerHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\scenes-server\ExtensionFieldSetsImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\scenes-server\SceneHandlerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\scenes-server\scenes-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\scenes-server\SceneTableImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\software-diagnostics-server\CodegenIntegration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\software-diagnostics-server\software-diagnostics-logic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\software-diagnostics-server\software-fault-listener.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\switch-server\switch-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\thread-network-diagnostics-server\thread-network-diagnostics-provider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\thread-network-diagnostics-server\thread-network-diagnostics-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\time-format-localization-server\time-format-localization-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\time-synchronization-server\DefaultTimeSyncDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\time-synchronization-server\time-synchronization-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\time-synchronization-server\TimeSyncDataProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\user-label-server\user-label-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\clusters\wifi-network-diagnostics-server\wifi-network-diagnostics-server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\ClusterStateCache.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\CommandHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\CommandHandlerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\CommandHandlerInterfaceRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\CommandResponseSender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\CommandSender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\data-model-provider\ActionReturnStatus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\data-model-provider\MetadataLookup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\data-model-provider\ProviderMetadataTree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\data-model\FabricScopedPreEncodedValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\data-model\PreEncodedValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\data-model\StructDecodeIterator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\data-model\WrappedStructEncoder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\DeviceProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\EventManagement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\FailSafeContext.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\GlobalAttributes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\icd\server\ICDCheckInSender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\icd\server\ICDConfigurationData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\icd\server\ICDManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\icd\server\ICDMonitoringTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\icd\server\ICDNotifier.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\InteractionModelDelegatePointers.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\InteractionModelEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\ArrayBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\ArrayParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributeDataIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributeDataIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributePathIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributePathIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributeReportIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributeReportIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributeStatusIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\AttributeStatusIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\Builder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\ClusterPathIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\CommandDataIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\CommandPathIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\CommandStatusIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\DataVersionFilterIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\DataVersionFilterIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventDataIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventFilterIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventFilterIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventPathIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventPathIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventReportIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventReportIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\EventStatusIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\InvokeRequestMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\InvokeRequests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\InvokeResponseIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\InvokeResponseIBs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\InvokeResponseMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\ListBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\ListParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\MessageBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\MessageDefHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\MessageParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\Parser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\ReadRequestMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\ReportDataMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\StatusIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\StatusResponseMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\StructBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\StructParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\SubscribeRequestMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\SubscribeResponseMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\TimedRequestMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\WriteRequestMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\MessageDef\WriteResponseMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\OperationalSessionSetup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\PendingResponseTrackerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\ReadClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\ReadHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\reporting\Engine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\reporting\reporting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\reporting\ReportSchedulerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\reporting\SynchronizedReportSchedulerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\SafeAttributePersistenceProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server-cluster\DefaultServerCluster.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server-cluster\ServerClusterInterface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server\AclStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server\CommissioningWindowManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server\DefaultAclStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server\Dnssd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server\EchoHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\server\Server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\SimpleSubscriptionResumptionStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\StatusResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\StorageDelegateWrapper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\SubscriptionResumptionSessionEstablisher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\TimedHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\TimedRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\TimerDelegates.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\attribute-metadata.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\attribute-storage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\attribute-table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\binding-table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\DataModelHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\ember-io-storage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\ember-strings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\generic-callback-stubs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\MatterCallbacks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\persistence\AttributePersistenceProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\persistence\DefaultAttributePersistenceProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\persistence\DeferredAttributePersistenceProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\privilege-storage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\util\util.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\WriteClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\app\WriteHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\ble\BLEEndPoint.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\ble\BleError.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\ble\BleLayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\ble\BleUUID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\ble\BtpEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\attestation_verifier\DeviceAttestationVerifier.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\CertificationDeclaration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\CHIPCert.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\CHIPCertFromX509.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\CHIPCertToX509.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\DeviceAttestationConstructor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\DeviceAttestationCredsProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\examples\DeviceAttestationCredsExample.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\examples\ExampleDACs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\examples\ExamplePAI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\FabricTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\GenerateChipX509Cert.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\GroupDataProviderImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\LastKnownGoodTime.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\PersistentStorageOpCertStore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\credentials\tests\CHIPAttCert_test_vectors.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\crypto\CHIPCryptoPAL.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\crypto\PersistentStorageOperationalKeystore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\crypto\PSAOperationalKeystore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\crypto\PSASessionKeystore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\crypto\RandUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\CodegenDataModelProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\CodegenDataModelProvider_Read.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\CodegenDataModelProvider_Write.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\EmberAttributeDataBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\EmberMetadata.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\Instance.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\data-model-providers\codegen\ServerClusterInterfaceRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\InetArgParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\InetError.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\InetInterface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\InetInterfaceImplDefault.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\IPAddress-StringFuncts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\IPAddress.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\IPPacketInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\IPPrefix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\UDPEndPoint.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\inet\UDPEndPointImplOpenThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\address_resolve\AddressResolve.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\address_resolve\AddressResolve_DefaultImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\asn1\ASN1Error.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\asn1\ASN1OID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\asn1\ASN1Reader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\asn1\ASN1Time.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\asn1\ASN1Writer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\CHIPError.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\CHIPKeyIds.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\ErrorStr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\OTAImageHeader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\TLVCircularBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\TLVDebug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\TLVReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\TLVTags.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\TLVUpdater.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\TLVUtilities.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\core\TLVWriter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\dnssd\Advertiser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\dnssd\Discovery_ImplPlatform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\dnssd\IPAddressSorter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\dnssd\Resolver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\dnssd\ResolverProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\dnssd\ServiceNaming.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\dnssd\TxtFields.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\BLE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\Config.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\Device.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\Dns.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\Help.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\Meta.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\OnboardingCodes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\Ota.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\commands\Stat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\CommandSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\Engine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\MainLoopSilabs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\streamer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\shell\streamer_silabs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\Base64.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\BufferReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\BufferWriter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\BytesCircularBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\BytesToHex.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\CHIPArgParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\CHIPMem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\CHIPPlatformMemory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\FibonacciUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\FixedBufferAllocator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\IniEscaping.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\logging\BinaryLogging.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\logging\TextOnlyLogging.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\PersistentStorageAudit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\Pool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\PrivateHeap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\ReadOnlyBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\StringBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\ThreadOperationalDataset.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\TimeUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\utf8.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\verhoeff\Verhoeff.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\verhoeff\Verhoeff10.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\lib\support\ZclString.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ApplicationExchangeDispatch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ErrorCategory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ExchangeContext.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ExchangeMessageDispatch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ExchangeMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ReliableMessageContext.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ReliableMessageMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\messaging\ReliableMessageProtocolConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\CommissionableDataProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\DeviceControlServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\DeviceInfoProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\DeviceInstanceInfoProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\DiagnosticDataProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\Entropy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\FreeRTOS\SystemTimeSupport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\GeneralUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\Globals.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\LockTracker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\OpenThread\DnssdImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\OpenThread\GenericNetworkCommissioningThreadDriver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\OpenThread\OpenThreadDnssdImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\OpenThread\OpenThreadUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\PersistedStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\PlatformEventSupport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\RuntimeOptionsProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\CHIPMem-Platform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\ConfigurationManagerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\DiagnosticDataProviderImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\efr32\BLEManagerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\efr32\CHIPCryptoPALPsaEfr32.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\efr32\ConnectivityManagerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\efr32\Efr32PsaOpaqueKeypair.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\efr32\Efr32PsaOperationalKeystore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\efr32\OTAImageProcessorImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\efr32\ThreadStackManagerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\KeyValueStoreManagerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\Logging.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\MigrationManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\platformAbstraction\GsdkSpam.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\platformAbstraction\SilabsPlatform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\PlatformManagerImpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\silabs\SilabsConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\platform\SingletonConfigurationManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\BdxMessages.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\BdxTransferDiagnosticLog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\BdxTransferProxyDiagnosticLog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\BdxTransferServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\BdxTransferSession.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\BdxUri.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\StatusCode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\bdx\TransferFacilitator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\echo\EchoClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\echo\EchoServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\interaction_model\StatusCode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\Protocols.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\CASEDestinationId.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\CASEServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\CASESession.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\CheckInCounter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\CheckinMessage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\DefaultSessionResumptionStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\MessageCounterManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\PairingSession.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\PASESession.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\SessionEstablishmentExchangeDispatch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\SimpleSessionResumptionStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\StatusReport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\secure_channel\UnsolicitedStatusHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\user_directed_commissioning\UserDirectedCommissioningClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\protocols\user_directed_commissioning\UserDirectedCommissioningServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\Base38Decode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\Base38Encode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\ManualSetupPayloadGenerator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\ManualSetupPayloadParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\OnboardingCodesUtil.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\QRCodeSetupPayloadGenerator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\QRCodeSetupPayloadParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\SetupPayload.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\setup_payload\SetupPayloadHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemClock.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemError.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemLayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemLayerImplFreeRTOS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemMutex.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemPacketBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemStats.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\SystemTimer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\TLVPacketBufferBackingStore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\system\WakeEvent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\CryptoContext.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\GroupPeerMessageCounter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\raw\BLE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\raw\MessageHeader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\raw\PeerAddress.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\raw\UDP.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\SecureMessageCodec.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\SecureSession.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\SecureSessionTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\Session.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\SessionHolder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\SessionManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\matter_2.7.0\third_party\matter_sdk\src\transport\TransportMgrBase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\src\AppTask.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\src\BindingHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\src\DataModelCallbacks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\src\LightSwitchMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\slabs\MoTDimSolution\MoTDim\src\ShellCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\slabs\MoTDimSolution\MoTDim\simplicity_sdk_2025.6.2\platform\service\udelay\src\sl_udelay_armv6m_gcc.S" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{17D5305B-16A2-30B9-B827-B36015CF4226}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

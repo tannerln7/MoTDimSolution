@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/CMakeFiles/MoTDim-Bootloader-base"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/CMakeFiles/MoTDim-Bootloader-(CONFIG).rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/CMakeFiles/(CONFIG)/MoTDim-Bootloader-complete.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-Bootloader-prefix/src/MoTDim-Bootloader-stamp/(CONFIG)/MoTDim-Bootloader-build.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-Bootloader-prefix/src/MoTDim-Bootloader-stamp/(CONFIG)/MoTDim-Bootloader-configure.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-Bootloader-prefix/src/MoTDim-Bootloader-stamp/(CONFIG)/MoTDim-Bootloader-download.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-Bootloader-prefix/src/MoTDim-Bootloader-stamp/(CONFIG)/MoTDim-Bootloader-install.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-Bootloader-prefix/src/MoTDim-Bootloader-stamp/(CONFIG)/MoTDim-Bootloader-mkdir.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-Bootloader-prefix/src/MoTDim-Bootloader-stamp/(CONFIG)/MoTDim-Bootloader-patch.rule"
+		},
+		{
+			"file" : "C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-Bootloader-prefix/src/MoTDim-Bootloader-stamp/(CONFIG)/MoTDim-Bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"MoTDim-Bootloader"
+		],
+		"name" : "MoTDim-Bootloader"
+	}
+}

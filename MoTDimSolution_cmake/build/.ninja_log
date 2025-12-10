@@ -1,0 +1,11 @@
+# ninja log v6
+48	105	7869835412125553	MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-mkdir	13ab0f8cf0c9b62a
+214	268	7869835413756736	MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-patch	ae9ad924cd7e449a
+214	268	7869835413756736	C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-patch	ae9ad924cd7e449a
+48	105	7869835412125553	C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-mkdir	13ab0f8cf0c9b62a
+106	159	7869835412662130	MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-download	425ffa44fda2b279
+106	159	7869835412662130	C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-download	425ffa44fda2b279
+159	214	7869835413216885	MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-update	223a87365b5d8d92
+159	214	7869835413216885	C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-update	223a87365b5d8d92
+268	2724	7869835438316524	MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-configure	d568a6c4a61d642e
+268	2724	7869835438316524	C:/slabs/MoTDimSolution/MoTDimSolution_cmake/build/MoTDim-prefix/src/MoTDim-stamp/base/MoTDim-configure	d568a6c4a61d642e

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\slabs\MoTDimSolution\MoTDim\cmake_gcc\build\CMakeFiles\8c50771fa92bd551ced8576d5e66307b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2ED06CEE-7B4B-3D22-9038-C226FBE9E592}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

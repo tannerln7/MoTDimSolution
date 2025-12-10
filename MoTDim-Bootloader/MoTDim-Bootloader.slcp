@@ -1,0 +1,43 @@
+# Silicon Labs Project Configuration Tools: slcp, v0, Component selection file.
+project_name: MoTDim-Bootloader
+label: MoTDim-Bootloader
+description: |
+  This sample configuration of the simplicity bootloader configures the bootloader to use an external SPI flash to store firmware update images. The storage configuration is set up to store a single firmware update image at a time, in a single storage slot. The storage slot is configured to start at address 0x0 of the SPI flash, and have a size of 1024 kB. This can be configured on the "Storage" tab. This bootloader is compatible with Matter sample examples running on a Series 2 device.
+package: matter
+quality: production
+readme:
+- {path: readme.md}
+- {path: readme.md}
+sdk: {vendor: null, id: simplicity_sdk, version: 2025.6.2}
+toolchain_settings: []
+component:
+- {from: matter, id: matter_syscall_stubs}
+- {id: EFR32MG24B220F1536IM48}
+- {id: bootloader_aes_sha_ecdsa}
+- {id: bootloader_common_storage_single}
+- {id: bootloader_compression_lzma}
+- {id: bootloader_core}
+- {id: bootloader_crc}
+- {id: bootloader_debug}
+- {id: bootloader_delay_driver}
+- {id: bootloader_gbl_compression_lz4}
+- {id: bootloader_image_parser}
+- {id: bootloader_spi_controller_driver}
+- {id: bootloader_spiflash_storage}
+- {id: bootloader_token_management}
+- {id: psa_crypto_config}
+- instance: [inst0]
+  id: simple_rgb_pwm_led
+configuration:
+- {name: BTL_STORAGE_BASE_ADDRESS, value: '0'}
+- {name: SLOT0_ENABLE, value: '1'}
+- {name: SLOT0_START, value: '0'}
+- {name: SLOT0_SIZE, value: '1048576'}
+ui_hints:
+  highlight:
+  - {path: readme.md}
+sdk_extension:
+- {vendor: null, id: matter, version: 2.7.0}
+post_build:
+- {path: MoTDim-Bootloader.slpb, profile: bootloader_series_2}
+

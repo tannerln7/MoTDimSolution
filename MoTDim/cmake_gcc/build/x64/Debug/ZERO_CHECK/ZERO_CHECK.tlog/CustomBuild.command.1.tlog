@@ -1,0 +1,10 @@
+^C:\SLABS\MOTDIMSOLUTION\MOTDIM\CMAKE_GCC\BUILD\CMAKEFILES\8C50771FA92BD551CED8576D5E66307B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/slabs/MoTDimSolution/MoTDim/cmake_gcc -BC:/slabs/MoTDimSolution/MoTDim/cmake_gcc/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/slabs/MoTDimSolution/MoTDim/cmake_gcc/build/MoTDim.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
